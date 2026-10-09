@@ -115,8 +115,6 @@ Private staging deliberately blocks indexing. Public search performance, real-us
 
 The project uses TypeScript checks, linting, unit tests, browser workflow tests, and Linux integration tests. Native processing validation covers document output quality, corrupted or hostile inputs, cancellation, deadlines, temporary file cleanup, and private storage behavior.
 
-**Current status:** Source and staging configuration have been prepared for a Linux/Docker deployment. Advanced conversion tools remain unpublished until their real container execution, outputs, and security controls pass validation. This README describes the project architecture and intended behavior, not a claim that every component is already production-ready.
-
 ## Vision
 
 **Powerful PDF tools should feel simple.** FoxyPDF 2.0 aims to make document work approachable while maintaining a technically sound foundation for performance, privacy, and dependable processing.
