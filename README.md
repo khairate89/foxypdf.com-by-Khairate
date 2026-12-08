@@ -5,7 +5,7 @@
 FoxyPDF is a web-based collection of PDF tools designed around a straightforward idea: working with documents should be fast, accessible, and easy to understand. The project brings common PDF tasks into one clean interface, with an emphasis on practical workflows rather than complicated menus.
 
 **Website:** [foxypdf.com](https://foxypdf.com)  
-**Status:** Deployed and Live
+**Status:** Deployed and Live. New server tools comin soon. Currently improving security and privacy. Already GDPR compliant. ![GDPR Compliant](https://img.shields.io/badge/GDPR-Compliant-blue?style=for-the-badge&logo=shield&logoColor=white)
 
 ## Project goals
 
